@@ -37,11 +37,11 @@ Configure the API key outside the codebase:
 
 ```powershell
 $env:OPENAI_API_KEY="your-api-key"
-$env:OPENAI_MODEL="o3"
+$env:OPENAI_MODEL="gpt-6.1-terra"
 streamlit run streamlit_app.py
 ```
 
-You can also set `openai_api_key` in Streamlit secrets. `OPENAI_MODEL` is optional and defaults to `o3`.
+You can also set `openai_api_key` in Streamlit secrets. `OPENAI_MODEL` is optional and defaults to `gpt-6.1-terra`.
 
 ## Notes
 

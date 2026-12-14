@@ -58,7 +58,7 @@ Configured via environment variables or Streamlit secrets
 | Key | Purpose |
 |---|---|
 | `OPENAI_API_KEY` / `openai_api_key` | AI spec autofill (`services/ai_specs.py`) |
-| `OPENAI_MODEL` | Optional; defaults to `o3` |
+| `OPENAI_MODEL` | Optional; defaults to `gpt-6.1-terra` |
 | `SKU_GIT_TOKEN` / `git_token` | Lets `git_sync` push reference-data edits |
 | `reference_data_password` | Gates edits to the reference tables |
 | `save_users` | Optional override of the sidebar user list (`config.SAVE_USERS`) |

@@ -9,7 +9,7 @@ from typing import Any
 import streamlit as st
 
 
-DEFAULT_MODEL = "o3"
+DEFAULT_MODEL = "gpt-6.1-terra"
 MAX_SOURCE_CHARS = 24000
 
 
